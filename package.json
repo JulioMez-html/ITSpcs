@@ -1,0 +1,22 @@
+{
+  "name": "lab-inventory",
+  "version": "1.0.0",
+  "description": "Sistema de Inventario para Laboratorios de Cómputo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "serve -s .",
+    "start": "serve -s .",
+    "lint": "eslint *.js"
+  },
+  "keywords": ["inventario", "laboratorio", "computadoras", "firebase"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase": "^10.4.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "serve": "^14.2.1"
+  }
+}

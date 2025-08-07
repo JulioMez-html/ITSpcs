@@ -1,0 +1,163 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+/* Estilos para las tarjetas de computadoras */
+.computer-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.computer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+    background-color: #f0f0f0;
+}
+
+.default-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: #ced4da;
+}
+
+.status-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+.lab-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: #6c757d;
+    color: white;
+}
+
+/* Estilos para iconos de periféricos */
+.peripherals-icons {
+    font-size: 0.9rem;
+}
+
+.peripherals-icons i {
+    margin-right: 8px;
+}
+
+.available {
+    color: #28a745;
+}
+
+.not-available {
+    color: #dc3545;
+}
+
+/* Estilos para el modal de detalles */
+.detail-item {
+    margin-bottom: 15px;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.image-container img {
+    max-height: 300px;
+    width: 100%;
+    object-fit: contain;
+}
+
+/* Estilos para alertas */
+.alert-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2000;
+    max-width: 350px;
+}
+
+/* Responsive para dispositivos móviles */
+@media (max-width: 767.98px) {
+    .card-img-top {
+        height: 140px;
+    }
+    
+    .status-badge, .lab-badge {
+        font-size: 0.7rem;
+    }
+    
+    #computersList .col-md-4 {
+        margin-bottom: 15px;
+    }
+}
+
+/* Animación para el spinner de carga */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.spinner-border {
+    animation: fadeIn 0.3s ease-in-out forwards, spinner-border 0.75s linear infinite;
+}
+
+/* Estilos para el formulario y modales */
+.modal-lg {
+    max-width: 800px;
+}
+
+#imagePreview {
+    border: 1px solid #dee2e6;
+    padding: 3px;
+}
+
+/* Estilos para el drag & drop de imágenes */
+.drag-area {
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    padding: 30px;
+    text-align: center;
+    background-color: #f8f9fa;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.drag-area.active {
+    border-color: #0d6efd;
+    background-color: rgba(13, 110, 253, 0.1);
+}
+
+/* Estilos para la vista de detalles */
+.detail-row {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
